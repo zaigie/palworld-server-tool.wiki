@@ -24,8 +24,8 @@ rcon: # RCON 相关配置
   timeout: 5 # 请求 RCON 超时时间，推荐 <= 5
   sync_interval: 60 # 定时向 RCON 服务获取玩家在线情况的间隔，单位秒
 save: # 存档文件解析相关配置
-  path: "/path/to/your/Pal/Saved" # 存档文件路径
-  decode_path: "/path/to/your/sav_cli" # 存档解析工具路径
+  path: "C:\\steam\\steamapps\\common\\PalServer\\Pal\\Saved\\SaveGames\\0\\${一串HASH码}\\Level.sav" # 存档文件路径
+  decode_path: "C:\\palworld\\pst\\sav_cli.exe" # 存档解析工具路径
   sync_interval: 120 # 定时从存档获取数据的间隔，单位秒，推荐 >= 120
 manage: # 管理相关
   kick_non_whitelist: false # 玩家不在白名单是否自动踢出
