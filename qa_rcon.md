@@ -10,3 +10,14 @@
 - AdminPassword是密码,可以为空(**如果你的服务器25575端口外网可以访问,请务必设置密码**)
 - RCONPort=25575表示你端口为25575
 
+## 如何修改配置
+```
+...
+rcon: # RCON 相关配置
+  address: "127.0.0.1:25575" # RCON 地址
+  password: "" # 设置的 AdminPassword
+  timeout: 5 # 请求 RCON 超时时间，推荐 <= 5
+  sync_interval: 60 # 定时向 RCON 服务获取玩家在线情况的间隔，单位秒
+...
+  
+```
