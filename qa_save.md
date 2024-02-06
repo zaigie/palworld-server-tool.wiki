@@ -1,7 +1,7 @@
 # 游戏本体的存档文件路径
 ## windows存档路径
 - 找到你的steam安装目录下的`steamapps/common/PalServer/Pal/Saved/SaveGames/0/${一串HASH码}/Level.sav`
-- 复制完整路径,且用\\代替\  如`C:\\steam\\steamapps\\common\\PalServer\\Pal\\Saved\\SaveGames\\0\\${一串HASH码}\\Level.sav``
+- 复制完整路径,且用`\\`代替`\`  如` C:\\steam\\steamapps\\common\\PalServer\\Pal\\Saved\\SaveGames\\0\\${一串HASH码}\\Level.sav `
 
 ## linux存档路径
 > linux下只支持`steamcmd`启动
