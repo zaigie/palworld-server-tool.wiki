@@ -1,4 +1,4 @@
-# 使用windows部署面板
+# 使用windows部署面板(游戏本体由可执行文件部署)
 ## 1.准备需要的文件
 ### 1.1.下载
 - 下载页面地址: [https://github.com/zaigie/palworld-server-tool/releases/latest](https://github.com/zaigie/palworld-server-tool/releases/latest)
